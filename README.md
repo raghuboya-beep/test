@@ -26,4 +26,4 @@ ssh-add -l -> lists the identities (SSH keys) currently loaded into the SSH agen
 ssh -T git@github.com -> Test the connection added private key and public key from Github account
 git remote -v -> List the remote connections
 git remote add <nick-name> <repo-URL> -> Add the repo to where push and pull code
-
+these developer changes
